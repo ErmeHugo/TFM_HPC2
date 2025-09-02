@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dvdeh2yyrvvr5"
+path="res://.godot/imported/apartment_1_3d.obj-e8f93bbb6220a2a636693ae23e66bf64.mesh"
+
+[deps]
+
+files=["res://.godot/imported/apartment_1_3d.obj-e8f93bbb6220a2a636693ae23e66bf64.mesh"]
+
+source_file="res://assets/apartment_1_3d.obj"
+dest_files=["res://.godot/imported/apartment_1_3d.obj-e8f93bbb6220a2a636693ae23e66bf64.mesh", "res://.godot/imported/apartment_1_3d.obj-e8f93bbb6220a2a636693ae23e66bf64.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

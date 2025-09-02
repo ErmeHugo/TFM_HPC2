@@ -1,0 +1,41 @@
+to remove : 
+
+i = 58597
+i = 111325
+i = 132253
+i = 231731
+i = 232676
+
+i = 106018
+
+nrows=250000
+
+working index (test_1) :
+
+episode_to_plot == 470 (+/- 65 score) [0,0]
+episode_to_plot == 2184 (+/- 50 score) [0,0]
+episode_to_plot == 2766 (+/- 55 score) [3,3]
+episode_to_plot == 940 (+/- 65 score) [0,3]
+episode_to_plot == 7121 (+/- 35 score) [0,3]
+episode_to_plot == 7904 (+/- 35 score) [0,0]
+
+episode_to_plot == 7904 (smoothness 36.43) (high score == wrong)
+episode_to_plot == 525 (smoothness 7.77) (low score == good)
+
+episode_to_plot == 1467 (+/- 62 score) [2,0]
+
+
+
+TODO :
+    
+-add the 16 environment training to the paper somewhere
+
+Liste image : 
+
+chapitre 1 : RL https://www.ibm.com/think/topics/reinforcement-learning
+chapitre 2 : MABLESim from MABLESim: A Simulation Framework for Studying Accessibility Challenges for People with Disabilities within Indoor Environments
+chapitre 3 : BIM https://matterport.com/fr/bim
+             2D files into 3D files
+             wheelchair 
+chapitre 4 : fourniture (toilet etc) 
+             gamescene 
